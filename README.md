@@ -6,7 +6,6 @@ A hub-and-spoke AWS network design that connects an on-premises data center to D
 
 ![Hybrid network architecture](./architecture.png)
 
-The editable source is [`hybrid-network-tgw-vpn.excalidraw`](./hybrid-network-tgw-vpn.excalidraw).
 
 ## Components
 
